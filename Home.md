@@ -1,4 +1,4 @@
-Welcome to the testing-pages wiki!
+Welcome to the testing pages wiki!
 I'm testing wiki's as well :D
 
 **Looks nice**
